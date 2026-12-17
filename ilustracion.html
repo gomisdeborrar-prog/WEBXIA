@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+    <link rel="icon" type="image/png" href="img/Alexiaklee.png">
+    <link rel="stylesheet" href="./css/porfolio.css">
+</head>
+
+<body id="top">
+
+<!-- BOTÓN VOLVER ARRIBA -->
+
+<a href="#top" class="boton-arriba">↑</a>
+
+
+<!-- CABECERA -->
+
+<header>
+    <div>
+        <a href="index.html">
+            <img src="img/mi nombre 3.png" alt="Logo Alexia Klee" class="logo">
+        </a>
+    </div>
+</header>
+
+
+<!-- MENÚ DE NAVEGACIÓN -->
+
+<nav>
+
+    <input type="checkbox" id="menu-checkbox">
+    <label for="menu-checkbox" class="menu-toggle">☰</label>
+
+    <div class="menu">
+
+        <!-- PORTFOLIO -->
+
+        <div class="dropdown">
+
+            <a href="portfolio.html" class="dropbtn">PORTFOLIO ▼</a>
+
+            <input type="checkbox" id="comic-toggle" class="submenu-toggle">
+
+            <label for="comic-toggle" class="dropbtn-mobile">
+                PORTFOLIO ▼
+            </label>
+
+            <div class="dropdown-content">
+                <a href="portfolio.html" class="all-comics">ALL PORTFOLIO</a>
+                <a href="character.html">CHARACTER DESIGN</a>
+                <a href="visdev.html">VISUAL DEVELOPMENT</a>
+                <a href="prop.html">PROP DESIGN</a>
+                <a href="comic.html">COMIC</a>
+                <a href="editorial.html">EDITORIAL</a>
+                <a href="demoreel.html">DEMO REEL</a>
+            </div>
+
+        </div>
+
+
+        <!-- PROJECTS -->
+
+        <div class="dropdown">
+
+            <a href="proyectos.html" class="dropbtn">PROJECTS ▼</a>
+
+            <input type="checkbox" id="projects-toggle" class="submenu-toggle">
+
+            <label for="projects-toggle" class="dropbtn-mobile">
+                PROJECTS ▼
+            </label>
+
+            <div class="dropdown-content">
+                <a href="proyectos.html" class="all-comics">ALL PROJECTS</a>
+                <a href="amitiempo.html">AT MY TIME</a>
+                <a href="fantasyband.html">FANTASY BAND</a>
+                <a href="childrencorn.html">CHILDREN OF THE CORN</a>
+                <a href="miestrella.html">MY STAR</a>
+                <a href="banshee.html">BANSHEE</a>
+            </div>
+
+        </div>
+
+
+        <a href="ilustracion.html" class="activo">ILLUSTRATION</a>
+
+        <a href="sobremi.html">ABOUT ME</a>
+
+
+        <!-- CONTACT -->
+
+        <div class="dropdown">
+
+            <span class="dropbtn">CONTACT ME ▼</span>
+
+            <input type="checkbox" id="contact-toggle" class="submenu-toggle">
+
+            <label for="contact-toggle" class="dropbtn-mobile">
+                CONTACT ME ▼
+            </label>
+
+            <div class="dropdown-content">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alexiakleeberg@gmail.com" target="_blank">GMAIL</a>
+
+                <a href="https://alexiaklee.carrd.co/" target="_blank">ALL MY SOCIALS</a>
+
+                <a href="https://www.instagram.com/alexiaklee" target="_blank">INSTAGRAM</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- GALERÍA -->
+
+<div class="container">
+
+    <div class="galeria2">
+
+        <!-- SIZER PARA MASONRY -->
+        <div class="galeria2-sizer"></div>
+
+        <a href="#img1">
+            <img src="img/6.jpg" alt="">
+        </a>
+
+        <a href="#img2">
+            <img src="img/3.jpg" alt="">
+        </a>
+
+        <a href="#img3">
+            <img src="img/Caballera y ninfa.jpg" alt="">
+        </a>
+
+        <a href="#img4">
+            <img src="img/ouran.jpg" alt="">
+        </a>
+
+        <a href="#img5">
+            <img src="img/Montaña.jpg" alt="">
+        </a>
+
+        <a href="#img6">
+            <img src="img/5.jpg" alt="">
+        </a>
+
+        <a href="#img7">
+            <img src="img/albedo3.jpg" alt="">
+        </a>
+
+        <a href="#img8">
+            <img src="img/7.jpg" alt="">
+        </a>
+
+        <a href="#img9">
+            <img src="img/freddi.jpg" alt="">
+        </a>
+
+        <a href="#img10">
+            <img src="img/2.jpg" alt="">
+        </a>
+
+        <a href="#img11">
+            <img src="img/nadjaa.jpg" alt="">
+        </a>
+
+        <a href="#img12">
+            <img src="img/epicc.jpg" alt="">
+        </a>
+
+        <a href="#img13">
+            <img src="img/hades.jpg" alt="">
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- MODALES -->
+
+<div id="img1" class="modal">
+    <a href="#" class="cerrar">×</a>
+    <a href="#img5" class="anterior">❮</a>
+    <img src="img/albedo3.jpg">
+    <a href="#img2" class="siguiente">❯</a>
+</div>
+
+
+<div id="img2" class="modal">
+    <a href="#" class="cerrar">×</a>
+    <a href="#img1" class="anterior">❮</a>
+    <img src="img/Caballera y ninfa.jpg">
+    <a href="#img3" class="siguiente">❯</a>
+</div>
+
+
+<div id="img3" class="modal">
+    <a href="#" class="cerrar">×</a>
+    <a href="#img2" class="anterior">❮</a>
+    <img src="img/disco.jpg">
+    <a href="#img4" class="siguiente">❯</a>
+</div>
+
+
+<div id="img4" class="modal">
+    <a href="#" class="cerrar">×</a>
+    <a href="#img3" class="anterior">❮</a>
+    <img src="img/Montaña.jpg">
+    <a href="#img5" class="siguiente">❯</a>
+</div>
+
+
+<div id="img5" class="modal">
+    <a href="#" class="cerrar">×</a>
+    <a href="#img4" class="anterior">❮</a>
+    <img src="img/viktor_2.jpg">
+    <a href="#img1" class="siguiente">❯</a>
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <h2>ALEXIAKLEE</h2>
+
+    <h3>Alexia Kleeberg</h3>
+
+    <p>Illustration · Concept Art · VisDev · Comic</p>
+
+    <div class="footer-links">
+        <a href="sobremi.html">About Me</a>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alexiakleeberg@gmail.com" target="_blank">
+            Contact Me
+        </a>
+
+        <a href="https://www.instagram.com/alexiaklee" target="_blank">
+            Instagram
+        </a>
+    </div>
+
+    <p>© 2026 Alexiaklee</p>
+
+    <p>alexiakleeberg@gmail.com</p>
+
+</footer>
+
+
+<!-- LIBRERÍAS MASONRY -->
+
+<script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+
+<script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+
+
+<!-- JAVASCRIPT GALERÍA 2 -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const galeria2 = document.querySelector(".galeria2");
+
+    if (!galeria2) return;
+
+    imagesLoaded(galeria2, function () {
+
+        const msnry = new Masonry(galeria2, {
+
+            itemSelector: ".galeria2 a",
+
+            columnWidth: ".galeria2-sizer",
+
+            gutter: 18,
+
+            percentPosition: true,
+
+            horizontalOrder: false
+
+        });
+
+        // Recalcular cuando cambie el tamaño de pantalla
+
+        window.addEventListener("resize", function () {
+
+            msnry.layout();
+
+        });
+
+    });
+
+});
+
+
+/* MENÚ DESPLEGABLE MÓVIL */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const menus = document.querySelectorAll(".submenu-toggle");
+
+    menus.forEach(menu => {
+
+        menu.addEventListener("change", function () {
+
+            if (this.checked) {
+
+                menus.forEach(other => {
+
+                    if (other !== this) {
+                        other.checked = false;
+                    }
+
+                });
+
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
+
